@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "FlowSmart traffic-signal simulation: idling, emissions and ambulance priority in mixed Indian traffic"
+authors:
+  - family-names: Jalan
+    given-names: Aarav
+  - family-names: Zaveri
+    given-names: Darsh
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+message: "If you use this code or data, please cite it as below."

@@ -1,0 +1,88 @@
+{
+  "seeds": [
+    807201,
+    807202,
+    807203,
+    807204,
+    807205,
+    807206,
+    807207,
+    807208,
+    807209,
+    807210,
+    807211,
+    807212,
+    807213,
+    807214,
+    807215,
+    807216,
+    807217,
+    807218,
+    807219,
+    807220,
+    807221,
+    807222,
+    807223,
+    807224,
+    807225,
+    807226,
+    807227,
+    807228,
+    807229,
+    807230
+  ],
+  "methods": [
+    "actuated"
+  ],
+  "template": [
+    26,
+    23,
+    36,
+    26
+  ],
+  "order": "UDGC",
+  "min_green_s": 8,
+  "max_green_s": 36,
+  "amber_s": 3,
+  "red_s": 1,
+  "window_s": 300,
+  "cap_s": 1800,
+  "X": 0.7,
+  "saturation_veh_s": [
+    2.5984546360917244,
+    3.6266201395812563,
+    2.334662678630774,
+    2.243270189431705
+  ],
+  "arrival_veh_s": [
+    0.3989885183160196,
+    0.49134853504004117,
+    0.5060946193677032,
+    0.3545814170392049
+  ],
+  "occupancy": {
+    "2w": 1.2,
+    "car": 1.6,
+    "auto": 2.4,
+    "bus": 22,
+    "lcv": 1.4
+  },
+  "python": "3.12.3",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "simulation": [
+    22,
+    "SUMO 1.29.0"
+  ],
+  "hashes": {
+    "scripts/vijay_check.py": "c4f9988e779fbc62aaca2d6ebf6625fafa253edacba9d48c66e3ce4542de06d4",
+    "flowsmart/policies.py": "06793433e72789c99a4244ddee3ac7cd9df93f901d4e664165804a819664f7f4",
+    "archive/flowsmart-sim/vijay/net/vijay.net.xml": "2693afadab73bb9c8aa5c0c5ba6481058f024d82295f60994140abc3247160e1",
+    "archive/flowsmart-sim/vijay/satflow_best.json": "3ecba29d974de0db0a40053eac9d1079b898f8e3c371b9f9dcc7969dd5c2b86b",
+    "configs/scenarios.json": "8cf0a4d57243ba9d9393a4b4ffc746c94247f3c89576222a9f9b54d34276cfb4",
+    "configs/factors.json": "55bf2eee0866b57dbdd3a98773a79cbbbf843c956214f0f5a79f4ebb1013b41c",
+    "scripts/vijay_actuated.py": "8014da6857c0c07fb5228bde9da4685deac481ec02e7f55775a82d201771f878",
+    "evidence/vijay30/results.csv": "ca94d80a623e60ada53dee143346456909981099c8c5c0d420c5e73a43f9b918"
+  },
+  "gap_s": 2,
+  "analysis": "post hoc"
+}

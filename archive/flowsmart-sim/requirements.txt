@@ -1,0 +1,4 @@
+eclipse-sumo==1.29.0
+libsumo==1.29.0
+sumolib==1.29.0
+scipy>=1.11

@@ -1,0 +1,4 @@
+src/out/
+src/net/
+__pycache__/
+*.tripinfo.xml

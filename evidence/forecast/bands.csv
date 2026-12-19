@@ -1,0 +1,13 @@
+network,method,tapes,point_radius,whole_tape_radius
+corridor,persistence,100,7,16
+corridor,profile,100,7.9,13.18
+corridor,ewma,100,6,14.75
+four_way,persistence,100,6,11
+four_way,profile,100,3.6399999999999997,7.72
+four_way,ewma,100,5,9.75
+grid,persistence,100,7,16
+grid,profile,100,7.619999999999999,12.62
+grid,ewma,100,7.234375,14
+junction,persistence,100,9,16
+junction,profile,100,7.58,11.68
+junction,ewma,100,8.5,13.0

@@ -1,0 +1,97 @@
+{
+  "mode": "standard",
+  "count": 3900,
+  "blocks": 300,
+  "invalid": [],
+  "primary": [
+    {
+      "method": "v8",
+      "reference": "fixed",
+      "metric": "co2_kg",
+      "scheduled": 300,
+      "absolute_n": 300,
+      "mean_change": -3.209793581666659,
+      "n": 300,
+      "mean_pct": -8.474426803044599,
+      "median_pct": -5.842231357343984,
+      "low": -9.233628415106597,
+      "high": -7.735004402191626,
+      "sd_pct": 16.187224596481048,
+      "p95_pct": 13.531674207546425,
+      "worst_pct": 28.2922140655418,
+      "worst_id": "fs8-469389-v8",
+      "wins": 212,
+      "ties": 0
+    },
+    {
+      "method": "v8",
+      "reference": "fixed",
+      "metric": "person_s",
+      "scheduled": 300,
+      "absolute_n": 300,
+      "mean_change": -8387.461999999994,
+      "n": 300,
+      "mean_pct": -12.209004921274941,
+      "median_pct": -11.536884699088194,
+      "low": null,
+      "high": null,
+      "sd_pct": 27.106989347441395,
+      "p95_pct": 30.516563608933367,
+      "worst_pct": 113.0171740827479,
+      "worst_id": "fs8-482914-v8",
+      "wins": 215,
+      "ties": 0
+    },
+    {
+      "method": "v8",
+      "reference": "pressure",
+      "metric": "co2_kg",
+      "scheduled": 300,
+      "absolute_n": 300,
+      "mean_change": -0.7883640316666657,
+      "n": 300,
+      "mean_pct": -3.5154620837539463,
+      "median_pct": -3.063743403346833,
+      "low": -4.172599621004092,
+      "high": -2.875516346216601,
+      "sd_pct": 8.730587082411612,
+      "p95_pct": 10.612068063629824,
+      "worst_pct": 20.435842355406983,
+      "worst_id": "fs8-452556-v8",
+      "wins": 195,
+      "ties": 0
+    },
+    {
+      "method": "v8",
+      "reference": "pressure",
+      "metric": "person_s",
+      "scheduled": 300,
+      "absolute_n": 300,
+      "mean_change": -2218.9046666666704,
+      "n": 300,
+      "mean_pct": -6.489886406572745,
+      "median_pct": -7.164792135592236,
+      "low": null,
+      "high": null,
+      "sd_pct": 15.20882661891029,
+      "p95_pct": 20.41164633059072,
+      "worst_pct": 37.909827550384435,
+      "worst_id": "fs8-411330-v8",
+      "wins": 204,
+      "ties": 0
+    }
+  ],
+  "passed": false,
+  "pareto": {
+    "person_s": [
+      "actuated"
+    ],
+    "ambulance_s": [
+      "fixed",
+      "actuated"
+    ],
+    "worst_phase_s": [
+      "actuated"
+    ]
+  }
+}

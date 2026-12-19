@@ -1,0 +1,47 @@
+<routes>
+
+  <vType id="2w"   vClass="motorcycle" length="2.0" minGap="1.0" maxSpeed="16.7" accel="3.0" decel="5.0" sigma="0.6" emissionClass="HBEFA4/MC_4S_le250cc_Euro-4" color="1,0.6,0"/>
+  <vType id="car"  vClass="passenger"  length="4.3" minGap="2.0" maxSpeed="16.7" accel="2.6" decel="4.5" sigma="0.5" emissionClass="HBEFA4/PC_petrol_Euro-4"/>
+  <vType id="auto" vClass="passenger"  length="2.9" minGap="1.2" maxSpeed="12.5" accel="1.8" decel="4.0" sigma="0.6" emissionClass="HBEFA4/PC_CNG_petrol_Euro-4_(CNG)" color="0.2,0.8,0.2"/>
+  <vType id="bus"  vClass="bus"        length="12"  minGap="2.5" maxSpeed="13.9" accel="1.2" decel="4.0" sigma="0.5" emissionClass="HBEFA4/UBus_Std_gt15-18t_Euro-IV_SCR"/>
+  <vType id="lcv"  vClass="delivery"   length="6.0" minGap="2.5" maxSpeed="13.9" accel="1.5" decel="4.0" sigma="0.5" emissionClass="HBEFA4/LCV_diesel_N1-III_Euro-4"/>
+  <vTypeDistribution id="mix" vTypes="2w car auto bus lcv" probabilities="0.45 0.28 0.17 0.04 0.06"/>
+  <vType id="amb" vClass="emergency" length="5.5" minGap="2.0" maxSpeed="16.7" accel="2.5" decel="5.0" sigma="0.3" emissionClass="HBEFA4/LCV_diesel_N1-III_Euro-4" color="1,0,0"/>
+
+  <flow id="f_EW_0" type="mix" begin="0" end="1200" from="E_in" to="W_out" period="exp(0.11083)" departLane="best" departSpeed="max"/>
+  <flow id="f_ES_0" type="mix" begin="0" end="1200" from="E_in" to="S_out" period="exp(0.02375)" departLane="best" departSpeed="max"/>
+  <flow id="f_EN_0" type="mix" begin="0" end="1200" from="E_in" to="N_out" period="exp(0.02375)" departLane="best" departSpeed="max"/>
+  <flow id="f_WE_0" type="mix" begin="0" end="1200" from="W_in" to="E_out" period="exp(0.10208)" departLane="best" departSpeed="max"/>
+  <flow id="f_WN_0" type="mix" begin="0" end="1200" from="W_in" to="N_out" period="exp(0.02187)" departLane="best" departSpeed="max"/>
+  <flow id="f_WS_0" type="mix" begin="0" end="1200" from="W_in" to="S_out" period="exp(0.02187)" departLane="best" departSpeed="max"/>
+  <flow id="f_NS_0" type="mix" begin="0" end="1200" from="N_in" to="S_out" period="exp(0.04375)" departLane="best" departSpeed="max"/>
+  <flow id="f_NE_0" type="mix" begin="0" end="1200" from="N_in" to="E_out" period="exp(0.00937)" departLane="best" departSpeed="max"/>
+  <flow id="f_NW_0" type="mix" begin="0" end="1200" from="N_in" to="W_out" period="exp(0.00937)" departLane="best" departSpeed="max"/>
+  <flow id="f_SN_0" type="mix" begin="0" end="1200" from="S_in" to="N_out" period="exp(0.03792)" departLane="best" departSpeed="max"/>
+  <flow id="f_SW_0" type="mix" begin="0" end="1200" from="S_in" to="W_out" period="exp(0.00813)" departLane="best" departSpeed="max"/>
+  <flow id="f_SE_0" type="mix" begin="0" end="1200" from="S_in" to="E_out" period="exp(0.00813)" departLane="best" departSpeed="max"/>
+  <flow id="f_EW_1200" type="mix" begin="1200" end="2400" from="E_in" to="W_out" period="exp(0.18472)" departLane="best" departSpeed="max"/>
+  <flow id="f_ES_1200" type="mix" begin="1200" end="2400" from="E_in" to="S_out" period="exp(0.03958)" departLane="best" departSpeed="max"/>
+  <flow id="f_EN_1200" type="mix" begin="1200" end="2400" from="E_in" to="N_out" period="exp(0.03958)" departLane="best" departSpeed="max"/>
+  <flow id="f_WE_1200" type="mix" begin="1200" end="2400" from="W_in" to="E_out" period="exp(0.17014)" departLane="best" departSpeed="max"/>
+  <flow id="f_WN_1200" type="mix" begin="1200" end="2400" from="W_in" to="N_out" period="exp(0.03646)" departLane="best" departSpeed="max"/>
+  <flow id="f_WS_1200" type="mix" begin="1200" end="2400" from="W_in" to="S_out" period="exp(0.03646)" departLane="best" departSpeed="max"/>
+  <flow id="f_NS_1200" type="mix" begin="1200" end="2400" from="N_in" to="S_out" period="exp(0.07292)" departLane="best" departSpeed="max"/>
+  <flow id="f_NE_1200" type="mix" begin="1200" end="2400" from="N_in" to="E_out" period="exp(0.01562)" departLane="best" departSpeed="max"/>
+  <flow id="f_NW_1200" type="mix" begin="1200" end="2400" from="N_in" to="W_out" period="exp(0.01562)" departLane="best" departSpeed="max"/>
+  <flow id="f_SN_1200" type="mix" begin="1200" end="2400" from="S_in" to="N_out" period="exp(0.06319)" departLane="best" departSpeed="max"/>
+  <flow id="f_SW_1200" type="mix" begin="1200" end="2400" from="S_in" to="W_out" period="exp(0.01354)" departLane="best" departSpeed="max"/>
+  <flow id="f_SE_1200" type="mix" begin="1200" end="2400" from="S_in" to="E_out" period="exp(0.01354)" departLane="best" departSpeed="max"/>
+  <flow id="f_EW_2400" type="mix" begin="2400" end="3600" from="E_in" to="W_out" period="exp(0.12561)" departLane="best" departSpeed="max"/>
+  <flow id="f_ES_2400" type="mix" begin="2400" end="3600" from="E_in" to="S_out" period="exp(0.02692)" departLane="best" departSpeed="max"/>
+  <flow id="f_EN_2400" type="mix" begin="2400" end="3600" from="E_in" to="N_out" period="exp(0.02692)" departLane="best" departSpeed="max"/>
+  <flow id="f_WE_2400" type="mix" begin="2400" end="3600" from="W_in" to="E_out" period="exp(0.11569)" departLane="best" departSpeed="max"/>
+  <flow id="f_WN_2400" type="mix" begin="2400" end="3600" from="W_in" to="N_out" period="exp(0.02479)" departLane="best" departSpeed="max"/>
+  <flow id="f_WS_2400" type="mix" begin="2400" end="3600" from="W_in" to="S_out" period="exp(0.02479)" departLane="best" departSpeed="max"/>
+  <flow id="f_NS_2400" type="mix" begin="2400" end="3600" from="N_in" to="S_out" period="exp(0.04958)" departLane="best" departSpeed="max"/>
+  <flow id="f_NE_2400" type="mix" begin="2400" end="3600" from="N_in" to="E_out" period="exp(0.01063)" departLane="best" departSpeed="max"/>
+  <flow id="f_NW_2400" type="mix" begin="2400" end="3600" from="N_in" to="W_out" period="exp(0.01063)" departLane="best" departSpeed="max"/>
+  <flow id="f_SN_2400" type="mix" begin="2400" end="3600" from="S_in" to="N_out" period="exp(0.04297)" departLane="best" departSpeed="max"/>
+  <flow id="f_SW_2400" type="mix" begin="2400" end="3600" from="S_in" to="W_out" period="exp(0.00921)" departLane="best" departSpeed="max"/>
+  <flow id="f_SE_2400" type="mix" begin="2400" end="3600" from="S_in" to="E_out" period="exp(0.00921)" departLane="best" departSpeed="max"/>
+</routes>

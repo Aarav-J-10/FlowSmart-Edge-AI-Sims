@@ -1,0 +1,13 @@
+time_start,approach,movement,two_wheeler,car,auto,bus,lcv
+18:00,E,straight,0,0,0,0,0
+18:00,E,left,0,0,0,0,0
+18:00,E,right,0,0,0,0,0
+18:00,W,straight,0,0,0,0,0
+18:00,W,left,0,0,0,0,0
+18:00,W,right,0,0,0,0,0
+18:00,N,straight,0,0,0,0,0
+18:00,N,left,0,0,0,0,0
+18:00,N,right,0,0,0,0,0
+18:00,S,straight,0,0,0,0,0
+18:00,S,left,0,0,0,0,0
+18:00,S,right,0,0,0,0,0

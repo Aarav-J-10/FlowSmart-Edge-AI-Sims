@@ -1,0 +1,510 @@
+[
+  {
+    "source": "results/raw/raw_A_optfixed.json",
+    "label": "fixed_optimised",
+    "seed": 1,
+    "source_sha256": "f13ab8afd6fbdfad75290df2580591342bd12a5d883575ea59b8a66f6451c5a8",
+    "completed_id_type_sha256": "6d1a82f057174f564f0b0cfcd072c407b5d2c2b48aa8a36b70fd913e168d41cb",
+    "metrics": {
+      "idle_veh_s": {
+        "archived": 47492.0,
+        "rerun": 47492.0,
+        "match": true
+      },
+      "co2_kg": {
+        "archived": 229.19595780010874,
+        "rerun": 229.19595780010874,
+        "match": true
+      },
+      "idle_co2_kg": {
+        "archived": 46.32536002539235,
+        "rerun": 46.32536002539235,
+        "match": true
+      },
+      "fuel_kg": {
+        "archived": 73.98410046449268,
+        "rerun": 73.98410046449268,
+        "match": true
+      },
+      "end_t": {
+        "archived": 3680,
+        "rerun": 3680,
+        "match": true
+      },
+      "teleports": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "collisions": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "trips_done": {
+        "archived": 1835,
+        "rerun": 1835,
+        "match": true
+      },
+      "mean_timeloss": {
+        "archived": 39.94807084468665,
+        "rerun": 39.94807084468665,
+        "match": true
+      },
+      "depart_delay_s": {
+        "archived": 985.4,
+        "rerun": 985.4,
+        "match": true
+      },
+      "fallbacks": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      }
+    },
+    "raw": {
+      "scenario": "A",
+      "mode": "fixed",
+      "seed": 1,
+      "fallbacks": 0,
+      "collisions": 0,
+      "idle_veh_s": 47492.0,
+      "co2_kg": 229.19595780010874,
+      "idle_co2_kg": 46.32536002539235,
+      "fuel_kg": 73.98410046449268,
+      "end_t": 3680,
+      "teleports": 0,
+      "n_veh": 1835,
+      "trips_done": 1835,
+      "depart_delay_s": 985.4,
+      "max_depart_delay": 3.41,
+      "mean_timeloss": 39.94807084468665,
+      "resid_halt": 11,
+      "resid_pending": 0,
+      "resid_net": 25
+    }
+  },
+  {
+    "source": "results/raw/raw_A_v2.json",
+    "label": "flowsmart2",
+    "seed": 1,
+    "source_sha256": "7123979af18ab0497677a23df5e2ca8f3a6274853070a873be3de434203f6ac2",
+    "completed_id_type_sha256": "6d1a82f057174f564f0b0cfcd072c407b5d2c2b48aa8a36b70fd913e168d41cb",
+    "metrics": {
+      "idle_veh_s": {
+        "archived": 38485.0,
+        "rerun": 38485.0,
+        "match": true
+      },
+      "co2_kg": {
+        "archived": 220.85084481557303,
+        "rerun": 220.85084481557303,
+        "match": true
+      },
+      "idle_co2_kg": {
+        "archived": 37.9455924323722,
+        "rerun": 37.9455924323722,
+        "match": true
+      },
+      "fuel_kg": {
+        "archived": 71.28836068410973,
+        "rerun": 71.28836068410973,
+        "match": true
+      },
+      "end_t": {
+        "archived": 3665,
+        "rerun": 3665,
+        "match": true
+      },
+      "teleports": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "collisions": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "trips_done": {
+        "archived": 1835,
+        "rerun": 1835,
+        "match": true
+      },
+      "mean_timeloss": {
+        "archived": 34.625689373297,
+        "rerun": 34.625689373297,
+        "match": true
+      },
+      "depart_delay_s": {
+        "archived": 989.4,
+        "rerun": 989.4,
+        "match": true
+      },
+      "fallbacks": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      }
+    },
+    "raw": {
+      "scenario": "A",
+      "mode": "flowsmart2",
+      "seed": 1,
+      "fallbacks": 0,
+      "collisions": 0,
+      "idle_veh_s": 38485.0,
+      "co2_kg": 220.85084481557303,
+      "idle_co2_kg": 37.9455924323722,
+      "fuel_kg": 71.28836068410973,
+      "end_t": 3665,
+      "teleports": 0,
+      "n_veh": 1835,
+      "trips_done": 1835,
+      "depart_delay_s": 989.4,
+      "max_depart_delay": 4.41,
+      "mean_timeloss": 34.625689373297,
+      "resid_halt": 4,
+      "resid_pending": 0,
+      "resid_net": 19
+    }
+  },
+  {
+    "source": "results/raw/raw_B_optfixed.json",
+    "label": "fixed_optimised",
+    "seed": 1,
+    "source_sha256": "75a2b51eb544dfa3b03a7bf13519f6763a3f80c7403b2c06170fd305078f22a8",
+    "completed_id_type_sha256": "43e1ef9c16c5073ef7d93af9a605abcecdc0d0a86ed8d8cded52e4f8319c446d",
+    "metrics": {
+      "idle_veh_s": {
+        "archived": 25598.0,
+        "rerun": 25598.0,
+        "match": true
+      },
+      "co2_kg": {
+        "archived": 414.43269245596787,
+        "rerun": 414.43269245596787,
+        "match": true
+      },
+      "idle_co2_kg": {
+        "archived": 24.247868837424402,
+        "rerun": 24.247868837424402,
+        "match": true
+      },
+      "fuel_kg": {
+        "archived": 133.76308631436314,
+        "rerun": 133.76308631436314,
+        "match": true
+      },
+      "end_t": {
+        "archived": 1745,
+        "rerun": 1745,
+        "match": true
+      },
+      "teleports": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "collisions": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "trips_done": {
+        "archived": 2152,
+        "rerun": 2152,
+        "match": true
+      },
+      "mean_timeloss": {
+        "archived": 29.27740241635688,
+        "rerun": 29.27740241635688,
+        "match": true
+      },
+      "depart_delay_s": {
+        "archived": 1546.44,
+        "rerun": 1546.44,
+        "match": true
+      },
+      "amb_min": {
+        "archived": 3.55,
+        "rerun": 3.55,
+        "match": true
+      },
+      "fallbacks": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      }
+    },
+    "raw": {
+      "scenario": "B",
+      "mode": "fixed",
+      "seed": 1,
+      "fallbacks": 0,
+      "collisions": 0,
+      "idle_veh_s": 25598.0,
+      "co2_kg": 414.43269245596787,
+      "idle_co2_kg": 24.247868837424402,
+      "fuel_kg": 133.76308631436314,
+      "end_t": 1745,
+      "teleports": 0,
+      "n_veh": 2152,
+      "trips_done": 2152,
+      "depart_delay_s": 1546.44,
+      "max_depart_delay": 6.07,
+      "mean_timeloss": 29.27740241635688,
+      "resid_halt": null,
+      "resid_pending": null,
+      "resid_net": null,
+      "amb_min": 3.55
+    }
+  },
+  {
+    "source": "results/raw/raw_B_coord.json",
+    "label": "flowsmart_coord",
+    "seed": 1,
+    "source_sha256": "f942c1e654d89b17f1726c326ddcb139f7f228bb8c54049c03c318ef3f15a289",
+    "completed_id_type_sha256": "43e1ef9c16c5073ef7d93af9a605abcecdc0d0a86ed8d8cded52e4f8319c446d",
+    "metrics": {
+      "idle_veh_s": {
+        "archived": 25062.0,
+        "rerun": 25062.0,
+        "match": true
+      },
+      "co2_kg": {
+        "archived": 414.8293352998064,
+        "rerun": 414.8293352998064,
+        "match": true
+      },
+      "idle_co2_kg": {
+        "archived": 23.9461268304421,
+        "rerun": 23.9461268304421,
+        "match": true
+      },
+      "fuel_kg": {
+        "archived": 133.89149433146218,
+        "rerun": 133.89149433146218,
+        "match": true
+      },
+      "end_t": {
+        "archived": 1738,
+        "rerun": 1738,
+        "match": true
+      },
+      "teleports": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "collisions": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "trips_done": {
+        "archived": 2152,
+        "rerun": 2152,
+        "match": true
+      },
+      "mean_timeloss": {
+        "archived": 29.57309944237918,
+        "rerun": 29.57309944237918,
+        "match": true
+      },
+      "depart_delay_s": {
+        "archived": 1549.44,
+        "rerun": 1549.44,
+        "match": true
+      },
+      "amb_min": {
+        "archived": 3.0166666666666666,
+        "rerun": 3.0166666666666666,
+        "match": true
+      },
+      "fallbacks": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      }
+    },
+    "raw": {
+      "scenario": "B",
+      "mode": "flowsmart_coord",
+      "seed": 1,
+      "fallbacks": 0,
+      "collisions": 0,
+      "idle_veh_s": 25062.0,
+      "co2_kg": 414.8293352998064,
+      "idle_co2_kg": 23.9461268304421,
+      "fuel_kg": 133.89149433146218,
+      "end_t": 1738,
+      "teleports": 0,
+      "n_veh": 2152,
+      "trips_done": 2152,
+      "depart_delay_s": 1549.44,
+      "max_depart_delay": 6.68,
+      "mean_timeloss": 29.57309944237918,
+      "resid_halt": null,
+      "resid_pending": null,
+      "resid_net": null,
+      "amb_min": 3.0166666666666666
+    }
+  },
+  {
+    "source": "vijay/results/raw_vijay_final2.json",
+    "label": "fixed2s_opt",
+    "seed": 1,
+    "source_sha256": "f149cce0e8498e12efeedba82ccfd0496b3661de374c321c36ca5ec4446644fd",
+    "completed_id_type_sha256": "30ba1478a82c50cab9a4bbd3ae4826fadba1efb1a6e800e7a93903d395db2e30",
+    "metrics": {
+      "idle_veh_s": {
+        "archived": 341144.0,
+        "rerun": 341144.0,
+        "match": true
+      },
+      "co2_kg": {
+        "archived": 1122.8240200532177,
+        "rerun": 1122.8240200532177,
+        "match": true
+      },
+      "end_t": {
+        "archived": 3858,
+        "rerun": 3858,
+        "match": true
+      },
+      "teleports": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "collisions": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "trips_done": {
+        "archived": 7601,
+        "rerun": 7601,
+        "match": true
+      },
+      "mean_timeloss": {
+        "archived": 57.69390474937508,
+        "rerun": 57.69390474937508,
+        "match": true
+      },
+      "depart_delay_s": {
+        "archived": 4972.65,
+        "rerun": 4972.65,
+        "match": true
+      },
+      "fallbacks": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      }
+    },
+    "raw": {
+      "mode": "fixed",
+      "seed": 1,
+      "clear": [
+        2,
+        0
+      ],
+      "X": 0.85,
+      "scale": 1.0,
+      "pattern": "base",
+      "idle_veh_s": 341144.0,
+      "co2_kg": 1122.8240200532177,
+      "trips_done": 7601,
+      "teleports": 0,
+      "depart_delay_s": 4972.65,
+      "mean_timeloss": 57.69390474937508,
+      "resid": {
+        "net": 201,
+        "pending": 0
+      },
+      "end_t": 3858,
+      "fallbacks": 0,
+      "collisions": 0
+    }
+  },
+  {
+    "source": "vijay/results/raw_vijay_final_ad0.json",
+    "label": "split_ad",
+    "seed": 1,
+    "source_sha256": "77d2d04c2a9d58c4ed583a9f5711d3a3e3385e57978198a7bd4f451824fd8f4e",
+    "completed_id_type_sha256": "30ba1478a82c50cab9a4bbd3ae4826fadba1efb1a6e800e7a93903d395db2e30",
+    "metrics": {
+      "idle_veh_s": {
+        "archived": 293230.0,
+        "rerun": 293230.0,
+        "match": true
+      },
+      "co2_kg": {
+        "archived": 1081.6862723308639,
+        "rerun": 1081.6862723308639,
+        "match": true
+      },
+      "end_t": {
+        "archived": 3729,
+        "rerun": 3729,
+        "match": true
+      },
+      "teleports": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "collisions": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      },
+      "trips_done": {
+        "archived": 7601,
+        "rerun": 7601,
+        "match": true
+      },
+      "mean_timeloss": {
+        "archived": 52.07521773450862,
+        "rerun": 52.07521773450862,
+        "match": true
+      },
+      "depart_delay_s": {
+        "archived": 4922.65,
+        "rerun": 4922.65,
+        "match": true
+      },
+      "fallbacks": {
+        "archived": 0,
+        "rerun": 0,
+        "match": true
+      }
+    },
+    "raw": {
+      "mode": "flowsmart_split",
+      "seed": 1,
+      "clear": [
+        2,
+        0
+      ],
+      "X": 0.85,
+      "scale": 1.0,
+      "pattern": "base",
+      "idle_veh_s": 293230.0,
+      "co2_kg": 1081.6862723308639,
+      "trips_done": 7601,
+      "teleports": 0,
+      "depart_delay_s": 4922.65,
+      "mean_timeloss": 52.07521773450862,
+      "resid": {
+        "net": 172,
+        "pending": 0
+      },
+      "end_t": 3729,
+      "fallbacks": 0,
+      "collisions": 0
+    }
+  }
+]

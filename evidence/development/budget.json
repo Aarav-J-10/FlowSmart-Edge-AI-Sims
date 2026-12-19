@@ -1,0 +1,23 @@
+{
+  "code": "ebcb97b6c568d6d8c01867d514be9a8811b9ae6cb375d64184315a38a6dd2d44",
+  "estimates": {
+    "standard": {
+      "runs": 3900,
+      "two_worker_minutes": 6.754290687522371,
+      "raw_MB": 8.19
+    },
+    "full": {
+      "runs": 23400,
+      "two_worker_minutes": 40.525744125134224,
+      "raw_MB": 49.14
+    }
+  },
+  "grid_v8_python_peak_bytes": 120656,
+  "invalid": 0,
+  "mean_ms": 207.82432884684218,
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+  "logical_cpus": 4,
+  "workers": 2
+}

@@ -1,0 +1,1661 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="2w" vClass="motorcycle" length="2" width="0.8" minGap="1" maxSpeed="16.7" accel="3" decel="4.5" sigma="0.5" tau="1" latAlignment="arbitrary" minGapLat="0.3" lcSublane="2" emissionClass="HBEFA4/MC_4S_le250cc_Euro-4" />
+  <vType id="car" vClass="passenger" length="4.3" width="1.7" minGap="2" maxSpeed="16.7" accel="2.6" decel="4.5" sigma="0.5" tau="1" latAlignment="center" minGapLat="0.3" lcSublane="2" emissionClass="HBEFA4/PC_petrol_Euro-4" />
+  <vType id="auto" vClass="passenger" length="2.9" width="1.4" minGap="1.2" maxSpeed="12.5" accel="1.8" decel="4.5" sigma="0.5" tau="1" latAlignment="arbitrary" minGapLat="0.3" lcSublane="2" emissionClass="HBEFA4/PC_CNG_petrol_Euro-4_(CNG)" />
+  <vType id="bus" vClass="bus" length="12" width="2.5" minGap="2.5" maxSpeed="13.9" accel="1.2" decel="4.5" sigma="0.5" tau="1" latAlignment="center" minGapLat="0.3" lcSublane="2" emissionClass="HBEFA4/UBus_Std_gt15-18t_Euro-IV_SCR" />
+  <vType id="lcv" vClass="delivery" length="6" width="2" minGap="2.5" maxSpeed="13.9" accel="1.5" decel="4.5" sigma="0.5" tau="1" latAlignment="center" minGapLat="0.3" lcSublane="2" emissionClass="HBEFA4/LCV_diesel_N1-III_Euro-4" />
+  <vehicle id="v00000" type="bus" depart="0" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00001" type="2w" depart="0" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00002" type="2w" depart="1" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00003" type="lcv" depart="2" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00004" type="car" depart="2" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00005" type="auto" depart="2" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00006" type="bus" depart="3" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00007" type="auto" depart="3" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00008" type="2w" depart="3" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00009" type="auto" depart="4" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00010" type="2w" depart="5" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00011" type="lcv" depart="5" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00012" type="car" depart="5" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00013" type="auto" depart="5" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00014" type="car" depart="5" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00015" type="2w" depart="6" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00016" type="bus" depart="6" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00017" type="car" depart="6" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00018" type="bus" depart="7" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00019" type="bus" depart="7" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00020" type="2w" depart="8" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00021" type="auto" depart="8" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00022" type="car" depart="10" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00023" type="2w" depart="10" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00024" type="auto" depart="11" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00025" type="2w" depart="12" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00026" type="bus" depart="13" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00027" type="auto" depart="14" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00028" type="lcv" depart="14" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00029" type="car" depart="14" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00030" type="auto" depart="15" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00031" type="2w" depart="15" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00032" type="auto" depart="17" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00033" type="lcv" depart="17" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00034" type="auto" depart="18" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00035" type="car" depart="18" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00036" type="2w" depart="18" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00037" type="car" depart="20" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00038" type="auto" depart="20" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00039" type="2w" depart="20" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00040" type="2w" depart="20" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00041" type="car" depart="20" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00042" type="auto" depart="21" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00043" type="car" depart="22" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00044" type="2w" depart="23" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00045" type="2w" depart="23" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00046" type="2w" depart="25" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00047" type="2w" depart="25" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00048" type="2w" depart="25" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00049" type="2w" depart="26" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00050" type="car" depart="26" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00051" type="car" depart="26" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00052" type="car" depart="26" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00053" type="2w" depart="27" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00054" type="car" depart="27" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00055" type="bus" depart="27" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00056" type="auto" depart="28" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00057" type="bus" depart="28" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00058" type="car" depart="28" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00059" type="car" depart="28" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00060" type="2w" depart="28" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00061" type="2w" depart="28" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00062" type="auto" depart="29" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00063" type="2w" depart="29" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00064" type="2w" depart="29" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00065" type="car" depart="30" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00066" type="2w" depart="31" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00067" type="2w" depart="32" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00068" type="car" depart="32" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00069" type="auto" depart="33" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00070" type="2w" depart="33" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00071" type="2w" depart="33" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00072" type="car" depart="34" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00073" type="auto" depart="34" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00074" type="2w" depart="35" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00075" type="car" depart="35" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00076" type="car" depart="36" departLane="best" departSpeed="max">
+    <route edges="G_in D_out" />
+  </vehicle>
+  <vehicle id="v00077" type="car" depart="37" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00078" type="2w" depart="37" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00079" type="2w" depart="37" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00080" type="2w" depart="38" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00081" type="car" depart="39" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00082" type="2w" depart="40" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00083" type="2w" depart="41" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00084" type="2w" depart="41" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00085" type="car" depart="42" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00086" type="2w" depart="43" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00087" type="2w" depart="44" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00088" type="car" depart="44" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00089" type="2w" depart="44" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00090" type="auto" depart="44" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00091" type="2w" depart="44" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00092" type="2w" depart="45" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00093" type="2w" depart="48" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00094" type="2w" depart="48" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00095" type="2w" depart="48" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00096" type="auto" depart="48" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00097" type="auto" depart="49" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00098" type="auto" depart="49" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00099" type="lcv" depart="49" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00100" type="car" depart="50" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00101" type="2w" depart="50" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00102" type="2w" depart="51" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00103" type="2w" depart="51" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00104" type="2w" depart="52" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00105" type="car" depart="52" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00106" type="2w" depart="53" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00107" type="car" depart="53" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00108" type="car" depart="53" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00109" type="car" depart="53" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00110" type="2w" depart="54" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00111" type="2w" depart="54" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00112" type="lcv" depart="57" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00113" type="car" depart="59" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00114" type="2w" depart="59" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00115" type="auto" depart="59" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00116" type="lcv" depart="61" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00117" type="2w" depart="63" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00118" type="car" depart="63" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00119" type="car" depart="63" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00120" type="2w" depart="63" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00121" type="auto" depart="66" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00122" type="car" depart="66" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00123" type="auto" depart="66" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00124" type="car" depart="66" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00125" type="2w" depart="67" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00126" type="2w" depart="68" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00127" type="auto" depart="68" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00128" type="2w" depart="68" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00129" type="car" depart="69" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00130" type="2w" depart="70" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00131" type="bus" depart="71" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00132" type="2w" depart="72" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00133" type="car" depart="72" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00134" type="2w" depart="74" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00135" type="2w" depart="74" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00136" type="auto" depart="75" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00137" type="2w" depart="76" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00138" type="2w" depart="77" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00139" type="2w" depart="80" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00140" type="auto" depart="81" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00141" type="auto" depart="81" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00142" type="car" depart="82" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00143" type="2w" depart="82" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00144" type="car" depart="83" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00145" type="car" depart="84" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00146" type="2w" depart="84" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00147" type="2w" depart="85" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00148" type="2w" depart="86" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00149" type="car" depart="86" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00150" type="2w" depart="86" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00151" type="2w" depart="87" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00152" type="2w" depart="87" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00153" type="car" depart="89" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00154" type="2w" depart="90" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00155" type="auto" depart="90" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00156" type="car" depart="90" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00157" type="2w" depart="90" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00158" type="auto" depart="92" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00159" type="2w" depart="92" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00160" type="2w" depart="93" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00161" type="car" depart="93" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00162" type="auto" depart="93" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00163" type="2w" depart="93" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00164" type="2w" depart="94" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00165" type="2w" depart="94" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00166" type="2w" depart="95" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00167" type="auto" depart="96" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00168" type="2w" depart="97" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00169" type="car" depart="97" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00170" type="car" depart="98" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00171" type="auto" depart="98" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00172" type="2w" depart="98" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00173" type="car" depart="99" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00174" type="car" depart="99" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00175" type="2w" depart="100" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00176" type="2w" depart="100" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00177" type="2w" depart="102" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00178" type="auto" depart="102" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00179" type="car" depart="104" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00180" type="car" depart="105" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00181" type="car" depart="105" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00182" type="2w" depart="106" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00183" type="car" depart="107" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00184" type="auto" depart="110" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00185" type="lcv" depart="110" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00186" type="2w" depart="110" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00187" type="car" depart="111" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00188" type="auto" depart="111" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00189" type="2w" depart="112" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00190" type="2w" depart="112" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00191" type="car" depart="114" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00192" type="auto" depart="114" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00193" type="bus" depart="114" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00194" type="2w" depart="115" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00195" type="2w" depart="116" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00196" type="2w" depart="116" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00197" type="2w" depart="118" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00198" type="2w" depart="118" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00199" type="2w" depart="119" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00200" type="lcv" depart="119" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00201" type="auto" depart="119" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00202" type="2w" depart="120" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00203" type="car" depart="121" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00204" type="auto" depart="121" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00205" type="car" depart="122" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00206" type="auto" depart="122" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00207" type="2w" depart="122" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00208" type="car" depart="123" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00209" type="2w" depart="124" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00210" type="2w" depart="124" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00211" type="2w" depart="125" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00212" type="2w" depart="125" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00213" type="bus" depart="126" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00214" type="2w" depart="126" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00215" type="2w" depart="126" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00216" type="2w" depart="126" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00217" type="2w" depart="126" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00218" type="car" depart="127" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00219" type="auto" depart="127" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00220" type="2w" depart="128" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00221" type="lcv" depart="128" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00222" type="auto" depart="129" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00223" type="2w" depart="129" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00224" type="car" depart="129" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00225" type="auto" depart="130" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00226" type="car" depart="131" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00227" type="2w" depart="131" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00228" type="2w" depart="131" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00229" type="2w" depart="133" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00230" type="2w" depart="134" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00231" type="auto" depart="135" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00232" type="car" depart="136" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00233" type="2w" depart="137" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00234" type="2w" depart="137" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00235" type="car" depart="137" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00236" type="lcv" depart="137" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00237" type="car" depart="140" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00238" type="2w" depart="140" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00239" type="2w" depart="141" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00240" type="car" depart="142" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00241" type="2w" depart="142" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00242" type="2w" depart="143" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00243" type="2w" depart="143" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00244" type="car" depart="143" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00245" type="car" depart="144" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00246" type="auto" depart="145" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00247" type="auto" depart="145" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00248" type="auto" depart="145" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00249" type="2w" depart="146" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00250" type="2w" depart="147" departLane="best" departSpeed="max">
+    <route edges="G_in D_out" />
+  </vehicle>
+  <vehicle id="v00251" type="car" depart="147" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00252" type="auto" depart="147" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00253" type="auto" depart="147" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00254" type="car" depart="148" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00255" type="car" depart="148" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00256" type="car" depart="148" departLane="best" departSpeed="max">
+    <route edges="G_in D_out" />
+  </vehicle>
+  <vehicle id="v00257" type="car" depart="150" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00258" type="2w" depart="152" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00259" type="bus" depart="152" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00260" type="auto" depart="153" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00261" type="auto" depart="154" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00262" type="lcv" depart="154" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00263" type="car" depart="154" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00264" type="2w" depart="155" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00265" type="2w" depart="155" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00266" type="auto" depart="156" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00267" type="2w" depart="156" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00268" type="auto" depart="157" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00269" type="bus" depart="157" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00270" type="2w" depart="158" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00271" type="auto" depart="159" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00272" type="2w" depart="160" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00273" type="2w" depart="162" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00274" type="car" depart="162" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00275" type="auto" depart="162" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00276" type="car" depart="162" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00277" type="auto" depart="163" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00278" type="2w" depart="163" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00279" type="car" depart="164" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00280" type="2w" depart="165" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00281" type="car" depart="165" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00282" type="2w" depart="165" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00283" type="2w" depart="166" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00284" type="auto" depart="166" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00285" type="2w" depart="166" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00286" type="auto" depart="167" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00287" type="2w" depart="167" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00288" type="2w" depart="167" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00289" type="2w" depart="167" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00290" type="2w" depart="169" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00291" type="auto" depart="169" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00292" type="2w" depart="169" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00293" type="2w" depart="169" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00294" type="lcv" depart="170" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00295" type="car" depart="170" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00296" type="auto" depart="170" departLane="best" departSpeed="max">
+    <route edges="G_in D_out" />
+  </vehicle>
+  <vehicle id="v00297" type="2w" depart="170" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00298" type="2w" depart="170" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00299" type="2w" depart="171" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00300" type="car" depart="171" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00301" type="auto" depart="171" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00302" type="2w" depart="172" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00303" type="2w" depart="172" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00304" type="2w" depart="172" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00305" type="bus" depart="172" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00306" type="auto" depart="172" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00307" type="car" depart="173" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00308" type="2w" depart="173" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00309" type="car" depart="173" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00310" type="car" depart="173" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00311" type="car" depart="176" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00312" type="2w" depart="177" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00313" type="2w" depart="177" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00314" type="2w" depart="177" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00315" type="auto" depart="177" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00316" type="2w" depart="179" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00317" type="auto" depart="180" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00318" type="car" depart="180" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00319" type="2w" depart="181" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00320" type="car" depart="182" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00321" type="car" depart="182" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00322" type="car" depart="182" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00323" type="2w" depart="183" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00324" type="2w" depart="184" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00325" type="2w" depart="185" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00326" type="car" depart="185" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00327" type="2w" depart="185" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00328" type="car" depart="185" departLane="best" departSpeed="max">
+    <route edges="G_in D_out" />
+  </vehicle>
+  <vehicle id="v00329" type="car" depart="186" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00330" type="car" depart="186" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00331" type="2w" depart="186" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00332" type="2w" depart="187" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00333" type="2w" depart="187" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00334" type="car" depart="188" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00335" type="bus" depart="188" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00336" type="car" depart="190" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00337" type="car" depart="190" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00338" type="car" depart="191" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00339" type="2w" depart="191" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00340" type="2w" depart="191" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00341" type="car" depart="191" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00342" type="car" depart="191" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00343" type="2w" depart="192" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00344" type="2w" depart="192" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00345" type="2w" depart="192" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00346" type="bus" depart="192" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00347" type="2w" depart="192" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00348" type="auto" depart="193" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00349" type="car" depart="193" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00350" type="auto" depart="194" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00351" type="2w" depart="196" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00352" type="auto" depart="197" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00353" type="lcv" depart="198" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00354" type="2w" depart="199" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00355" type="2w" depart="199" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00356" type="2w" depart="200" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00357" type="lcv" depart="200" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00358" type="auto" depart="201" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00359" type="car" depart="201" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00360" type="car" depart="202" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00361" type="2w" depart="202" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00362" type="2w" depart="202" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00363" type="auto" depart="203" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00364" type="2w" depart="203" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00365" type="2w" depart="203" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00366" type="2w" depart="204" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00367" type="car" depart="204" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00368" type="2w" depart="204" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00369" type="2w" depart="206" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00370" type="car" depart="206" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00371" type="2w" depart="206" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00372" type="car" depart="206" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00373" type="2w" depart="208" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00374" type="car" depart="208" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00375" type="auto" depart="208" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00376" type="auto" depart="208" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00377" type="lcv" depart="209" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00378" type="2w" depart="209" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00379" type="car" depart="211" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00380" type="2w" depart="212" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00381" type="lcv" depart="213" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00382" type="2w" depart="213" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00383" type="2w" depart="213" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00384" type="car" depart="213" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00385" type="car" depart="214" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00386" type="2w" depart="214" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00387" type="auto" depart="215" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00388" type="2w" depart="215" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00389" type="auto" depart="215" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00390" type="2w" depart="215" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00391" type="2w" depart="216" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00392" type="bus" depart="216" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00393" type="car" depart="216" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00394" type="2w" depart="217" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00395" type="lcv" depart="217" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00396" type="2w" depart="217" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00397" type="auto" depart="218" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00398" type="car" depart="218" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00399" type="car" depart="219" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00400" type="auto" depart="219" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00401" type="car" depart="221" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00402" type="2w" depart="221" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00403" type="auto" depart="222" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00404" type="bus" depart="222" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00405" type="2w" depart="223" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00406" type="2w" depart="223" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00407" type="2w" depart="224" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00408" type="car" depart="224" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00409" type="auto" depart="224" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00410" type="car" depart="224" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00411" type="auto" depart="224" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00412" type="2w" depart="224" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00413" type="2w" depart="225" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00414" type="car" depart="226" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00415" type="lcv" depart="226" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00416" type="car" depart="228" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00417" type="car" depart="229" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00418" type="auto" depart="230" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00419" type="2w" depart="231" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00420" type="2w" depart="231" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00421" type="car" depart="231" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00422" type="car" depart="233" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00423" type="car" depart="234" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00424" type="2w" depart="234" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00425" type="car" depart="235" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00426" type="car" depart="235" departLane="best" departSpeed="max">
+    <route edges="G_in D_out" />
+  </vehicle>
+  <vehicle id="v00427" type="2w" depart="235" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00428" type="2w" depart="236" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00429" type="2w" depart="236" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00430" type="car" depart="236" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00431" type="lcv" depart="236" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00432" type="car" depart="237" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00433" type="2w" depart="238" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00434" type="2w" depart="239" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00435" type="car" depart="239" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00436" type="2w" depart="240" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00437" type="car" depart="240" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00438" type="2w" depart="241" departLane="best" departSpeed="max">
+    <route edges="U_in D_out" />
+  </vehicle>
+  <vehicle id="v00439" type="lcv" depart="242" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00440" type="auto" depart="243" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00441" type="car" depart="243" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00442" type="2w" depart="244" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00443" type="2w" depart="245" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00444" type="2w" depart="246" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00445" type="2w" depart="246" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00446" type="auto" depart="247" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00447" type="2w" depart="248" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00448" type="car" depart="248" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00449" type="auto" depart="248" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00450" type="2w" depart="249" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00451" type="2w" depart="250" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00452" type="2w" depart="250" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00453" type="2w" depart="251" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00454" type="auto" depart="251" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00455" type="2w" depart="251" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00456" type="2w" depart="252" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00457" type="2w" depart="252" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00458" type="auto" depart="252" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00459" type="2w" depart="253" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00460" type="car" depart="254" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00461" type="auto" depart="254" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00462" type="car" depart="255" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00463" type="2w" depart="255" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00464" type="car" depart="255" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00465" type="2w" depart="255" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00466" type="auto" depart="256" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00467" type="car" depart="256" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00468" type="2w" depart="256" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00469" type="2w" depart="256" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00470" type="2w" depart="256" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00471" type="2w" depart="257" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00472" type="2w" depart="259" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00473" type="auto" depart="260" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00474" type="2w" depart="260" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00475" type="lcv" depart="260" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00476" type="2w" depart="261" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00477" type="lcv" depart="262" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00478" type="car" depart="263" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00479" type="car" depart="263" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00480" type="2w" depart="264" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00481" type="lcv" depart="264" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00482" type="2w" depart="264" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00483" type="car" depart="265" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00484" type="lcv" depart="266" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00485" type="2w" depart="266" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00486" type="2w" depart="267" departLane="best" departSpeed="max">
+    <route edges="G_in D_out" />
+  </vehicle>
+  <vehicle id="v00487" type="car" depart="267" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00488" type="lcv" depart="268" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00489" type="car" depart="269" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00490" type="2w" depart="270" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00491" type="car" depart="271" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00492" type="2w" depart="271" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00493" type="lcv" depart="272" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00494" type="auto" depart="272" departLane="best" departSpeed="max">
+    <route edges="D_in U_out" />
+  </vehicle>
+  <vehicle id="v00495" type="2w" depart="273" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00496" type="auto" depart="273" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00497" type="car" depart="274" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00498" type="lcv" depart="274" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00499" type="2w" depart="275" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00500" type="2w" depart="275" departLane="best" departSpeed="max">
+    <route edges="C_in G_out" />
+  </vehicle>
+  <vehicle id="v00501" type="car" depart="275" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00502" type="car" depart="275" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00503" type="lcv" depart="276" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00504" type="2w" depart="276" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00505" type="2w" depart="276" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00506" type="car" depart="277" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00507" type="2w" depart="279" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00508" type="lcv" depart="279" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00509" type="auto" depart="280" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00510" type="car" depart="280" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00511" type="2w" depart="280" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00512" type="2w" depart="281" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00513" type="2w" depart="281" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00514" type="2w" depart="281" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00515" type="lcv" depart="282" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00516" type="car" depart="282" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00517" type="2w" depart="282" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00518" type="car" depart="282" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00519" type="auto" depart="283" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00520" type="car" depart="284" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00521" type="2w" depart="284" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00522" type="2w" depart="285" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00523" type="2w" depart="285" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00524" type="2w" depart="286" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00525" type="bus" depart="287" departLane="best" departSpeed="max">
+    <route edges="G_in D_out" />
+  </vehicle>
+  <vehicle id="v00526" type="car" depart="287" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00527" type="car" depart="288" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00528" type="2w" depart="288" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00529" type="2w" depart="289" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00530" type="car" depart="289" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00531" type="car" depart="289" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00532" type="2w" depart="291" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00533" type="car" depart="291" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00534" type="2w" depart="291" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00535" type="car" depart="292" departLane="best" departSpeed="max">
+    <route edges="G_in C_out" />
+  </vehicle>
+  <vehicle id="v00536" type="car" depart="292" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00537" type="2w" depart="292" departLane="best" departSpeed="max">
+    <route edges="U_in C_out" />
+  </vehicle>
+  <vehicle id="v00538" type="auto" depart="293" departLane="best" departSpeed="max">
+    <route edges="D_in G_out" />
+  </vehicle>
+  <vehicle id="v00539" type="2w" depart="293" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00540" type="2w" depart="293" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00541" type="car" depart="294" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00542" type="car" depart="294" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00543" type="auto" depart="294" departLane="best" departSpeed="max">
+    <route edges="G_in U_out" />
+  </vehicle>
+  <vehicle id="v00544" type="auto" depart="295" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00545" type="car" depart="295" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00546" type="auto" depart="296" departLane="best" departSpeed="max">
+    <route edges="C_in D_out" />
+  </vehicle>
+  <vehicle id="v00547" type="auto" depart="297" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+  <vehicle id="v00548" type="car" depart="298" departLane="best" departSpeed="max">
+    <route edges="C_in U_out" />
+  </vehicle>
+  <vehicle id="v00549" type="2w" depart="298" departLane="best" departSpeed="max">
+    <route edges="U_in G_out" />
+  </vehicle>
+  <vehicle id="v00550" type="car" depart="299" departLane="best" departSpeed="max">
+    <route edges="D_in C_out" />
+  </vehicle>
+</routes>

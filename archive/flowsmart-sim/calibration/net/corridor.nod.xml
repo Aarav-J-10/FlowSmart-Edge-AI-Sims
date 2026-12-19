@@ -1,0 +1,19 @@
+<nodes>
+  <node id="W0" x="-400" y="0" type="priority"/>
+  <node id="J0" x="0" y="0" type="traffic_light"/>
+  <node id="J1" x="400" y="0" type="traffic_light"/>
+  <node id="J2" x="800" y="0" type="traffic_light"/>
+  <node id="J3" x="1200" y="0" type="traffic_light"/>
+  <node id="J4" x="1600" y="0" type="traffic_light"/>
+  <node id="E0" x="2000" y="0" type="priority"/>
+  <node id="N0" x="0" y="250" type="priority"/>
+  <node id="N1" x="400" y="250" type="priority"/>
+  <node id="N2" x="800" y="250" type="priority"/>
+  <node id="N3" x="1200" y="250" type="priority"/>
+  <node id="N4" x="1600" y="250" type="priority"/>
+  <node id="S0" x="0" y="-250" type="priority"/>
+  <node id="S1" x="400" y="-250" type="priority"/>
+  <node id="S2" x="800" y="-250" type="priority"/>
+  <node id="S3" x="1200" y="-250" type="priority"/>
+  <node id="S4" x="1600" y="-250" type="priority"/>
+</nodes>

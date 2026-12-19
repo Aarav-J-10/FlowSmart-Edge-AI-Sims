@@ -1,0 +1,1884 @@
+{
+  "mode": "standard",
+  "frozen": {
+    "version": "FS8.0",
+    "choice": {
+      "fixed": 0,
+      "actuated": 2,
+      "pressure": 0.6,
+      "split": 1,
+      "mpc": 0.5,
+      "v8": 1.0
+    },
+    "source": "ebcb97b6c568d6d8c01867d514be9a8811b9ae6cb375d64184315a38a6dd2d44",
+    "dev": [
+      200000,
+      200001,
+      200002,
+      200003,
+      200004,
+      200005,
+      200006,
+      200007,
+      200008,
+      200009,
+      200010,
+      200011,
+      200012,
+      200013,
+      200014,
+      200015,
+      200016,
+      200017,
+      200018,
+      200019,
+      200020,
+      200021,
+      200022,
+      200023
+    ],
+    "validation": [
+      210000,
+      210001,
+      210002,
+      210003,
+      210004,
+      210005,
+      210006,
+      210007,
+      210008,
+      210009,
+      210010,
+      210011,
+      210012,
+      210013,
+      210014,
+      210015,
+      210016,
+      210017,
+      210018,
+      210019,
+      210020,
+      210021,
+      210022,
+      210023
+    ]
+  },
+  "blocks": [
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 410084
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 451598
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 450889
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 454098
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 425166
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 445918
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 453945
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 464449
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 434722
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 499518
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 433955
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 442572
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 473374
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 432476
+    },
+    {
+      "network": "junction",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 484760
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 412481
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 447731
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 485193
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 438441
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 438416
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 476117
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 443859
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 417565
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 431636
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 412778
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 416573
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 424645
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 449148
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 492668
+    },
+    {
+      "network": "junction",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 450420
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 421831
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 473733
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 465818
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 422000
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 431172
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 438141
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 446058
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 430948
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 411754
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 469865
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 486257
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 492354
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 431798
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 424004
+    },
+    {
+      "network": "junction",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 432111
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 444941
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 471570
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 435450
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 466265
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 497288
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 481967
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 443263
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 428132
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 459865
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 434959
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 461197
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 427353
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 425700
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 496956
+    },
+    {
+      "network": "junction",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 427421
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 466888
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 424383
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 469252
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 424468
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 448281
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 478222
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 493561
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 495500
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 476456
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 430078
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 477065
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 459408
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 482985
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 485484
+    },
+    {
+      "network": "junction",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 446359
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 428256
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 488884
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 421498
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 420516
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 442103
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 497298
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 458476
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 490310
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 489493
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 427031
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 439736
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 422836
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 477289
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 411330
+    },
+    {
+      "network": "four_way",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 411699
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 419128
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 458530
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 490408
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 460120
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 492825
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 427792
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 441304
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 493911
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 440640
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 481860
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 479352
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 435175
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 466418
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 439714
+    },
+    {
+      "network": "four_way",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 444402
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 473746
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 423959
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 453735
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 469478
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 495350
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 466870
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 441203
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 456513
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 499172
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 484345
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 440178
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 442053
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 482698
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 489817
+    },
+    {
+      "network": "four_way",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 483239
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 428569
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 467817
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 479859
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 483799
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 493613
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 480999
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 424263
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 490526
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 421450
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 495389
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 420293
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 450519
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 452081
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 419609
+    },
+    {
+      "network": "four_way",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 494288
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 418976
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 449494
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 449853
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 454473
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 487859
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 452556
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 410098
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 442493
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 485197
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 423711
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 410825
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 430415
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 427225
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 469236
+    },
+    {
+      "network": "four_way",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 488820
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 475459
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 482352
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 451725
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 467793
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 470640
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 451461
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 452985
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 467833
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 487394
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 453301
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 470597
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 461123
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 417539
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 469389
+    },
+    {
+      "network": "corridor",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 482914
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 410250
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 434341
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 467239
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 412638
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 478904
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 425096
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 428476
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 478499
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 418577
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 467715
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 434855
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 475675
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 493826
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 492657
+    },
+    {
+      "network": "corridor",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 450564
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 471262
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 430700
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 442884
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 463180
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 454574
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 455162
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 446729
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 478799
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 470349
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 477129
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 467174
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 498247
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 469197
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 440545
+    },
+    {
+      "network": "corridor",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 480963
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 489996
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 487717
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 499163
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 486111
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 413338
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 423302
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 425409
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 476571
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 458500
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 456125
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 492521
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 471202
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 445435
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 482246
+    },
+    {
+      "network": "corridor",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 475589
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 427239
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 412900
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 472622
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 432110
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 415248
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 475012
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 499390
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 416343
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 451323
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 497910
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 447169
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 426948
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 430188
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 423871
+    },
+    {
+      "network": "corridor",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 459472
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 431553
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 484811
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 490315
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 455438
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "ideal",
+      "seed": 440042
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 457841
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 435042
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 471864
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 471806
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "noisy",
+      "seed": 495885
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 438530
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 414543
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 410242
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 446232
+    },
+    {
+      "network": "grid",
+      "regime": "steady",
+      "sensor": "outage",
+      "seed": 419691
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 479254
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 415138
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 462540
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 460841
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "ideal",
+      "seed": 425178
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 475223
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 418366
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 498473
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 452952
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "noisy",
+      "seed": 449630
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 466218
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 485116
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 459152
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 497328
+    },
+    {
+      "network": "grid",
+      "regime": "surge",
+      "sensor": "outage",
+      "seed": 432261
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 498660
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 421704
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 437332
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 412349
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "ideal",
+      "seed": 448330
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 427590
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 446221
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 492655
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 412732
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "noisy",
+      "seed": 473708
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 456581
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 444209
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 428767
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 455949
+    },
+    {
+      "network": "grid",
+      "regime": "reverse",
+      "sensor": "outage",
+      "seed": 448271
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 456127
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 497881
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 481695
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 435941
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "ideal",
+      "seed": 429204
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 415705
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 422785
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 486896
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 429632
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "noisy",
+      "seed": 484455
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 454315
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 442809
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 498441
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 473791
+    },
+    {
+      "network": "grid",
+      "regime": "wave",
+      "sensor": "outage",
+      "seed": 454401
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 486606
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 437008
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 479558
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 410363
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "ideal",
+      "seed": 482022
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 427854
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 499532
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 441800
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 495037
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "noisy",
+      "seed": 470984
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 454342
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 428428
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 442083
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 435624
+    },
+    {
+      "network": "grid",
+      "regime": "blocked",
+      "sensor": "outage",
+      "seed": 415857
+    }
+  ],
+  "methods": [
+    "recorded",
+    "fixed",
+    "actuated",
+    "pressure",
+    "split",
+    "persistence",
+    "mpc",
+    "eco",
+    "coordinated",
+    "local",
+    "noeco",
+    "v8",
+    "selector"
+  ]
+}

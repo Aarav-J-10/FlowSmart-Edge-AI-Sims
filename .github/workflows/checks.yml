@@ -1,0 +1,21 @@
+name: Reproducibility
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test the model and check the frozen evidence
+        run: |
+          python scripts/check_release.py
+          python -m unittest discover -s tests -v
+          python -m flowsmart smoke
+          python -m flowsmart verify
+          python dashboard/check.py standard
+          python scripts/inventory.py --check

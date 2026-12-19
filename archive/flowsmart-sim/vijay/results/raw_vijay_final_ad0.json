@@ -1,0 +1,502 @@
+[
+ {
+  "mode": "flowsmart_split",
+  "seed": 1,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 293230.0,
+  "co2_kg": 1081.6862723308639,
+  "trips_done": 7601,
+  "teleports": 0,
+  "depart_delay_s": 4922.65,
+  "mean_timeloss": 52.07521773450862,
+  "resid": {
+   "net": 172,
+   "pending": 0
+  },
+  "end_t": 3729,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 2,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 249980.0,
+  "co2_kg": 1009.7124214387732,
+  "trips_done": 7493,
+  "teleports": 0,
+  "depart_delay_s": 4901.65,
+  "mean_timeloss": 45.7823848925664,
+  "resid": {
+   "net": 195,
+   "pending": 0
+  },
+  "end_t": 3753,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 3,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 325017.0,
+  "co2_kg": 1168.1474937683497,
+  "trips_done": 7817,
+  "teleports": 0,
+  "depart_delay_s": 5150.37,
+  "mean_timeloss": 57.03504797236791,
+  "resid": {
+   "net": 234,
+   "pending": 0
+  },
+  "end_t": 3992,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 4,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 305101.0,
+  "co2_kg": 1112.9016138709183,
+  "trips_done": 7646,
+  "teleports": 0,
+  "depart_delay_s": 5007.46,
+  "mean_timeloss": 53.88258828145435,
+  "resid": {
+   "net": 203,
+   "pending": 0
+  },
+  "end_t": 3827,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 5,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 327428.0,
+  "co2_kg": 1147.4944620517765,
+  "trips_done": 7692,
+  "teleports": 0,
+  "depart_delay_s": 5099.26,
+  "mean_timeloss": 57.2314391575663,
+  "resid": {
+   "net": 203,
+   "pending": 1
+  },
+  "end_t": 3963,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 6,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 312514.0,
+  "co2_kg": 1129.9654050882211,
+  "trips_done": 7813,
+  "teleports": 0,
+  "depart_delay_s": 5271.88,
+  "mean_timeloss": 53.92849865608601,
+  "resid": {
+   "net": 184,
+   "pending": 0
+  },
+  "end_t": 3806,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 7,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 313672.0,
+  "co2_kg": 1116.6131535096267,
+  "trips_done": 7731,
+  "teleports": 0,
+  "depart_delay_s": 5041.08,
+  "mean_timeloss": 54.614901047729916,
+  "resid": {
+   "net": 219,
+   "pending": 0
+  },
+  "end_t": 3844,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 8,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 266284.0,
+  "co2_kg": 1056.8426618202932,
+  "trips_done": 7512,
+  "teleports": 0,
+  "depart_delay_s": 4833.51,
+  "mean_timeloss": 48.03041932907348,
+  "resid": {
+   "net": 168,
+   "pending": 1
+  },
+  "end_t": 3742,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 9,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 300001.0,
+  "co2_kg": 1090.3801923729984,
+  "trips_done": 7608,
+  "teleports": 0,
+  "depart_delay_s": 4907.47,
+  "mean_timeloss": 53.669742376445846,
+  "resid": {
+   "net": 191,
+   "pending": 0
+  },
+  "end_t": 3906,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 10,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 288556.0,
+  "co2_kg": 1058.5047647092733,
+  "trips_done": 7529,
+  "teleports": 0,
+  "depart_delay_s": 4894.49,
+  "mean_timeloss": 52.186822951255145,
+  "resid": {
+   "net": 197,
+   "pending": 0
+  },
+  "end_t": 3896,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 11,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 327529.0,
+  "co2_kg": 1137.8494217615266,
+  "trips_done": 7681,
+  "teleports": 0,
+  "depart_delay_s": 5045.55,
+  "mean_timeloss": 57.767284207785444,
+  "resid": {
+   "net": 219,
+   "pending": 0
+  },
+  "end_t": 3992,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 12,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 264117.0,
+  "co2_kg": 1035.19905527507,
+  "trips_done": 7602,
+  "teleports": 0,
+  "depart_delay_s": 4865.96,
+  "mean_timeloss": 47.33397526966588,
+  "resid": {
+   "net": 178,
+   "pending": 0
+  },
+  "end_t": 3745,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 13,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 325246.0,
+  "co2_kg": 1144.648160945382,
+  "trips_done": 7706,
+  "teleports": 0,
+  "depart_delay_s": 5136.26,
+  "mean_timeloss": 56.60998832078899,
+  "resid": {
+   "net": 181,
+   "pending": 0
+  },
+  "end_t": 3788,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 14,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 336918.0,
+  "co2_kg": 1173.2873505822117,
+  "trips_done": 7856,
+  "teleports": 0,
+  "depart_delay_s": 5311.92,
+  "mean_timeloss": 57.31254964358452,
+  "resid": {
+   "net": 209,
+   "pending": 0
+  },
+  "end_t": 3891,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 15,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 310911.0,
+  "co2_kg": 1139.9504118507114,
+  "trips_done": 7698,
+  "teleports": 0,
+  "depart_delay_s": 5045.16,
+  "mean_timeloss": 54.388495713172254,
+  "resid": {
+   "net": 200,
+   "pending": 0
+  },
+  "end_t": 3816,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 16,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 306550.0,
+  "co2_kg": 1108.9462522378078,
+  "trips_done": 7626,
+  "teleports": 0,
+  "depart_delay_s": 4985.8,
+  "mean_timeloss": 54.473722790453714,
+  "resid": {
+   "net": 226,
+   "pending": 1
+  },
+  "end_t": 3859,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 17,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 290233.0,
+  "co2_kg": 1069.4890706246404,
+  "trips_done": 7580,
+  "teleports": 0,
+  "depart_delay_s": 4812.44,
+  "mean_timeloss": 52.083593667546175,
+  "resid": {
+   "net": 234,
+   "pending": 1
+  },
+  "end_t": 3913,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 18,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 298083.0,
+  "co2_kg": 1091.579346104245,
+  "trips_done": 7656,
+  "teleports": 0,
+  "depart_delay_s": 4967.81,
+  "mean_timeloss": 52.49972701149425,
+  "resid": {
+   "net": 228,
+   "pending": 0
+  },
+  "end_t": 3807,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 19,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 335160.0,
+  "co2_kg": 1164.1699555516443,
+  "trips_done": 7729,
+  "teleports": 0,
+  "depart_delay_s": 4989.87,
+  "mean_timeloss": 58.54307672402639,
+  "resid": {
+   "net": 207,
+   "pending": 4
+  },
+  "end_t": 3897,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ },
+ {
+  "mode": "flowsmart_split",
+  "seed": 20,
+  "clear": [
+   2,
+   0
+  ],
+  "X": 0.85,
+  "scale": 1.0,
+  "pattern": "base",
+  "idle_veh_s": 335193.0,
+  "co2_kg": 1167.7116357682678,
+  "trips_done": 7732,
+  "teleports": 0,
+  "depart_delay_s": 4954.54,
+  "mean_timeloss": 58.50935592343507,
+  "resid": {
+   "net": 251,
+   "pending": 0
+  },
+  "end_t": 3929,
+  "fallbacks": 0,
+  "collisions": 0,
+  "label": "split_ad"
+ }
+]
