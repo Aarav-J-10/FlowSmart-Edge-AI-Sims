@@ -1,0 +1,8 @@
+# CPython 3.12, optional microscopic simulation and archive reproduction
+eclipse-sumo==1.29.0
+libsumo==1.29.0
+numpy==2.2.6
+scipy==1.15.3
+sumo-data==1.29.0
+sumolib==1.29.0
+traci==1.29.0
