@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="900" viewBox="0 0 1240 900" role="img" aria-labelledby="title desc">
+  <title id="title">Four directed queue networks</title>
+  <desc id="desc">The two-phase and four-phase models use one node. The corridor links nodes 0 through 4 from left to right. The grid has horizontal links 0 to 1 and 2 to 3, and vertical links 0 to 2 and 1 to 3. Every arriving group has a simulated observation point.</desc>
+  <defs>
+    <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.1" fill="#4d7f85" opacity=".32"/>
+    </pattern>
+  </defs>
+  <rect width="1240" height="900" rx="20" fill="#0c2730"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="38" y="55" fill="#f3fff9" font-size="34" font-weight="700" text-anchor="start">Four layouts, one signal clock</text>
+    <text x="1200" y="54" fill="#9ed5c7" font-size="18" font-weight="600" text-anchor="end">SYNTHETIC NETWORKS    /    FS8.0</text>
+    <circle cx="52" cy="101" r="13" fill="#e6f5f1"/>
+    <text x="52" y="107" fill="#0c2730" font-size="16" font-weight="700" text-anchor="middle">0</text>
+    <text x="78" y="108" fill="#eafbf4" font-size="19" font-weight="500" text-anchor="start">Signal ID</text>
+    <path d="M215 101h43m-11-8 11 8-11 8" stroke="#9fc8ee" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <text x="273" y="108" fill="#eafbf4" font-size="19" font-weight="500" text-anchor="start">External entry</text>
+    <path d="M468 101h43m-11-8 11 8-11 8" stroke="#6ef4b5" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <text x="526" y="108" fill="#eafbf4" font-size="19" font-weight="500" text-anchor="start">Internal link</text>
+    <rect x="708" y="89" width="6" height="24" rx="3" fill="#ffc56d"/>
+    <text x="729" y="108" fill="#eafbf4" font-size="19" font-weight="500" text-anchor="start">Detector</text>
+    <text x="891" y="108" fill="#c1d6df" font-size="20" font-weight="650" text-anchor="start">P0</text>
+    <text x="935" y="108" fill="#eafbf4" font-size="19" font-weight="500" text-anchor="start">Phase group</text>
+    <rect x="30" y="142" width="577" height="333" rx="18" fill="#13343e" stroke="#2f535b"/>
+    <rect x="37" y="197" width="563" height="224" fill="url(#dots)"/>
+    <text x="55" y="181" fill="#77e7b5" font-size="20" font-weight="700" text-anchor="start">A</text>
+    <text x="100" y="182" fill="#f6fffd" font-size="25" font-weight="650" text-anchor="start">Two-phase junction</text>
+    <text x="55" y="453" fill="#bbd8db" font-size="19" font-weight="400" text-anchor="start">Two entries share one alternating signal.</text>
+    <g transform="translate(123 339) rotate(0)">
+      <path d="M0 0H184" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H184" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M178 -7L190 0L178 7Z" fill="#9fc8ee"/>
+      <rect x="163" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(339 213) rotate(90)">
+      <path d="M0 0H94" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H94" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M88 -7L100 0L88 7Z" fill="#9fc8ee"/>
+      <rect x="73" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="123" y="310" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P0</text>
+    <text x="375" y="224" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P1</text>
+    <circle cx="339" cy="339" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="339" y="346" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">0</text>
+    <rect x="633" y="142" width="577" height="333" rx="18" fill="#13343e" stroke="#2f535b"/>
+    <rect x="640" y="197" width="563" height="224" fill="url(#dots)"/>
+    <text x="658" y="181" fill="#77e7b5" font-size="20" font-weight="700" text-anchor="start">B</text>
+    <text x="703" y="182" fill="#f6fffd" font-size="25" font-weight="650" text-anchor="start">Unequal four-phase junction</text>
+    <text x="658" y="453" fill="#bbd8db" font-size="19" font-weight="400" text-anchor="start">Each arm gets a separate turn in the cycle.</text>
+    <g transform="translate(923 215) rotate(90)">
+      <path d="M0 0H66" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H66" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M60 -7L72 0L60 7Z" fill="#9fc8ee"/>
+      <rect x="45" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(1118 313) rotate(180)">
+      <path d="M0 0H163" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H163" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M157 -7L169 0L157 7Z" fill="#9fc8ee"/>
+      <rect x="142" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(923 404) rotate(-90)">
+      <path d="M0 0H59" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H59" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M53 -7L65 0L53 7Z" fill="#9fc8ee"/>
+      <rect x="38" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(723 313) rotate(0)">
+      <path d="M0 0H168" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H168" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M162 -7L174 0L162 7Z" fill="#9fc8ee"/>
+      <rect x="147" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="960" y="226" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P0</text>
+    <text x="1118" y="286" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P1</text>
+    <text x="960" y="412" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P2</text>
+    <text x="723" y="286" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P3</text>
+    <circle cx="923" cy="313" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="923" y="320" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">0</text>
+    <rect x="30" y="494" width="577" height="333" rx="18" fill="#13343e" stroke="#2f535b"/>
+    <rect x="37" y="549" width="563" height="224" fill="url(#dots)"/>
+    <text x="55" y="533" fill="#77e7b5" font-size="20" font-weight="700" text-anchor="start">C</text>
+    <text x="100" y="534" fill="#f6fffd" font-size="25" font-weight="650" text-anchor="start">Five-signal corridor</text>
+    <text x="55" y="805" fill="#bbd8db" font-size="19" font-weight="400" text-anchor="start">One through stream meets five side streams.</text>
+    <g transform="translate(159 586) rotate(90)">
+      <path d="M0 0H91" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H91" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M85 -7L97 0L85 7Z" fill="#9fc8ee"/>
+      <rect x="70" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(69 709) rotate(0)">
+      <path d="M0 0H58" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H58" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M52 -7L64 0L52 7Z" fill="#9fc8ee"/>
+      <rect x="37" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="189" y="591" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P1</text>
+    <g transform="translate(257 586) rotate(90)">
+      <path d="M0 0H91" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H91" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M85 -7L97 0L85 7Z" fill="#9fc8ee"/>
+      <rect x="70" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(159 709) rotate(0)">
+      <path d="M21 0H66" fill="none" stroke="#24584f" stroke-width="21" stroke-linecap="round"/>
+      <path d="M21 0H66" fill="none" stroke="#6ef4b5" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M60 -7L72 0L60 7Z" fill="#6ef4b5"/>
+      <rect x="45" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="287" y="591" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P1</text>
+    <g transform="translate(355 586) rotate(90)">
+      <path d="M0 0H91" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H91" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M85 -7L97 0L85 7Z" fill="#9fc8ee"/>
+      <rect x="70" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(257 709) rotate(0)">
+      <path d="M21 0H66" fill="none" stroke="#24584f" stroke-width="21" stroke-linecap="round"/>
+      <path d="M21 0H66" fill="none" stroke="#6ef4b5" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M60 -7L72 0L60 7Z" fill="#6ef4b5"/>
+      <rect x="45" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="385" y="591" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P1</text>
+    <g transform="translate(453 586) rotate(90)">
+      <path d="M0 0H91" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H91" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M85 -7L97 0L85 7Z" fill="#9fc8ee"/>
+      <rect x="70" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(355 709) rotate(0)">
+      <path d="M21 0H66" fill="none" stroke="#24584f" stroke-width="21" stroke-linecap="round"/>
+      <path d="M21 0H66" fill="none" stroke="#6ef4b5" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M60 -7L72 0L60 7Z" fill="#6ef4b5"/>
+      <rect x="45" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="483" y="591" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P1</text>
+    <g transform="translate(551 586) rotate(90)">
+      <path d="M0 0H91" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H91" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M85 -7L97 0L85 7Z" fill="#9fc8ee"/>
+      <rect x="70" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(453 709) rotate(0)">
+      <path d="M21 0H66" fill="none" stroke="#24584f" stroke-width="21" stroke-linecap="round"/>
+      <path d="M21 0H66" fill="none" stroke="#6ef4b5" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M60 -7L72 0L60 7Z" fill="#6ef4b5"/>
+      <rect x="45" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="581" y="591" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P1</text>
+    <text x="78" y="684" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P0</text>
+    <circle cx="159" cy="709" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="159" y="716" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">0</text>
+    <circle cx="257" cy="709" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="257" y="716" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">1</text>
+    <circle cx="355" cy="709" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="355" y="716" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">2</text>
+    <circle cx="453" cy="709" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="453" y="716" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">3</text>
+    <circle cx="551" cy="709" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="551" y="716" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">4</text>
+    <rect x="633" y="494" width="577" height="333" rx="18" fill="#13343e" stroke="#2f535b"/>
+    <rect x="640" y="549" width="563" height="224" fill="url(#dots)"/>
+    <text x="658" y="533" fill="#77e7b5" font-size="20" font-weight="700" text-anchor="start">D</text>
+    <text x="703" y="534" fill="#f6fffd" font-size="25" font-weight="650" text-anchor="start">Two-by-two grid</text>
+    <text x="658" y="805" fill="#bbd8db" font-size="19" font-weight="400" text-anchor="start">A first turn can change the outgoing group.</text>
+    <g transform="translate(838 566) rotate(90)">
+      <path d="M0 0H44" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H44" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M38 -7L50 0L38 7Z" fill="#9fc8ee"/>
+      <rect x="23" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(838 642) rotate(90)">
+      <path d="M21 0H83" fill="none" stroke="#24584f" stroke-width="21" stroke-linecap="round"/>
+      <path d="M21 0H83" fill="none" stroke="#6ef4b5" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M77 -7L89 0L77 7Z" fill="#6ef4b5"/>
+      <rect x="62" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="873" y="574" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P1</text>
+    <g transform="translate(1072 566) rotate(90)">
+      <path d="M0 0H44" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H44" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M38 -7L50 0L38 7Z" fill="#9fc8ee"/>
+      <rect x="23" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(1072 642) rotate(90)">
+      <path d="M21 0H83" fill="none" stroke="#24584f" stroke-width="21" stroke-linecap="round"/>
+      <path d="M21 0H83" fill="none" stroke="#6ef4b5" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M77 -7L89 0L77 7Z" fill="#6ef4b5"/>
+      <rect x="62" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="1107" y="574" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P1</text>
+    <g transform="translate(703 642) rotate(0)">
+      <path d="M0 0H103" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H103" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M97 -7L109 0L97 7Z" fill="#9fc8ee"/>
+      <rect x="82" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(838 642) rotate(0)">
+      <path d="M21 0H202" fill="none" stroke="#24584f" stroke-width="21" stroke-linecap="round"/>
+      <path d="M21 0H202" fill="none" stroke="#6ef4b5" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M196 -7L208 0L196 7Z" fill="#6ef4b5"/>
+      <rect x="181" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="708" y="621" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P0</text>
+    <g transform="translate(703 757) rotate(0)">
+      <path d="M0 0H103" fill="none" stroke="#345260" stroke-width="21" stroke-linecap="round"/>
+      <path d="M0 0H103" fill="none" stroke="#9fc8ee" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M97 -7L109 0L97 7Z" fill="#9fc8ee"/>
+      <rect x="82" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <g transform="translate(838 757) rotate(0)">
+      <path d="M21 0H202" fill="none" stroke="#24584f" stroke-width="21" stroke-linecap="round"/>
+      <path d="M21 0H202" fill="none" stroke="#6ef4b5" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M196 -7L208 0L196 7Z" fill="#6ef4b5"/>
+      <rect x="181" y="-12" width="6" height="24" rx="3" fill="#ffc56d"/>
+    </g>
+    <text x="708" y="736" fill="#c1d6df" font-size="18" font-weight="600" text-anchor="middle">P0</text>
+    <circle cx="838" cy="642" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="838" y="649" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">0</text>
+    <circle cx="1072" cy="642" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="1072" y="649" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">1</text>
+    <circle cx="838" cy="757" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="838" y="764" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">2</text>
+    <circle cx="1072" cy="757" r="20" fill="#e6f5f1" stroke="#75dcb4" stroke-width="2"/>
+    <text x="1072" y="764" fill="#0c2730" font-size="21" font-weight="700" text-anchor="middle">3</text>
+    <text x="35" y="871" fill="#bbd8db" font-size="19" font-weight="400" text-anchor="start">Arrows show arrivals at a signal. Final exits and individual lanes are omitted. All travel legs take 12 s.</text>
+  </g>
+</svg>

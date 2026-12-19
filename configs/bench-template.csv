@@ -1,0 +1,1 @@
+session_id,device_model,firmware_version,source_permission_ref,condition,event_class,events,minutes,true_positive,false_positive,false_negative,queue_mae_veh,p50_ms,p95_ms,p99_ms,max_ms,deadline_ms,missed_deadlines,peak_memory_mb,mean_power_w,recovery_ms,trace_differences,clearance_failures,operator_notes

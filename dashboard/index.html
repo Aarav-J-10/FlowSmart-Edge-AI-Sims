@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Compare two recorded FlowSmart simulations with the same synthetic traffic demand.">
+  <title>Signal replay · FlowSmart</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="traces.js"></script>
+  <script defer src="draw.js"></script>
+  <script defer src="replay.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap masthead">
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" fill="none">
+          <rect width="34" height="34" rx="10" fill="#076757"/>
+          <path d="M7 11h7q5 0 5 5v4q0 4 4 4h4m-4-4 4 4-4 4" stroke="#9bf5c1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M7 24h3q5 0 5-5v-4q0-5 5-5h7m-4-4 4 4-4 4" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        FlowSmart
+      </div>
+      <h1>Signal replay</h1>
+      <div class="spacer"></div>
+      <span class="mode">Simulation only</span>
+      <a class="help" href="#guide">Reading guide</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="missing" role="alert" class="warning">No replay loaded. Keep <code>traces.js</code> beside this file and open it in a browser with JavaScript enabled.</p>
+    <section id="player" hidden aria-label="Paired simulation">
+      <div class="controls">
+        <label>Network<select id="network"></select></label>
+        <label>Traffic pattern<select id="regime"></select></label>
+        <label>Sensing<select id="sensor"></select></label>
+        <label>Seed<select id="seed"></select></label>
+        <div class="match">
+          <strong id="match"></strong>
+          <span id="fingerprint"></span>
+        </div>
+      </div>
+      <p id="warning" role="status" class="warning" hidden></p>
+      <div class="timeline">
+        <button id="back" aria-label="Previous sample" title="Previous sample">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h2v14H5zm14 0L8 12l11 7z"/></svg>
+        </button>
+        <button id="play" aria-label="Play" title="Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path id="playIcon" d="M7 4l13 8-13 8z"/></svg>
+        </button>
+        <button id="next" aria-label="Next sample" title="Next sample">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 5h2v14h-2zM5 5l11 7-11 7z"/></svg>
+        </button>
+        <output id="elapsed" for="seek"></output>
+        <input type="range" id="seek" min="0" step="0.1" max="1" aria-label="Simulation time in seconds">
+        <span id="duration"></span>
+        <select id="speed" aria-label="Playback speed">
+          <option value="1">1×</option>
+          <option value="4">4×</option>
+          <option value="10" selected>10×</option>
+          <option value="20">20×</option>
+          <option value="60">60×</option>
+        </select>
+      </div>
+      <div id="pair" class="pair"></div>
+      <div class="legend">
+        <span><i class="green"></i>Green phase</span>
+        <span><i class="amber"></i>No green</span>
+        <span><i class="vehicles"></i>Queue</span>
+        <span><i class="pass"></i>Discharge</span>
+        <span>Each junction label shows its on-link queue in vehicles.</span>
+      </div>
+      <div class="lower">
+        <section class="panel trend">
+          <div class="heading">
+            <h2>Over time</h2>
+            <select id="metric" aria-label="Chart metric">
+              <option value="co2">Estimated CO₂ (kg)</option>
+              <option value="queue">Queued vehicles</option>
+              <option value="travel">Mean trip (s)</option>
+              <option value="trips">Completed trips</option>
+            </select>
+          </div>
+          <canvas id="chart" aria-label="Selected metric for both runs. Click to seek." role="img"></canvas>
+          <div class="key"><span class="a" id="labelA"></span><span class="b" id="labelB"></span></div>
+          <p id="difference"></p>
+        </section>
+        <section class="panel inspection">
+          <div class="heading">
+            <h2>Signal detail</h2>
+            <select id="junction" aria-label="Junction to inspect"></select>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <caption class="sr-only">Current phase observations by controller</caption>
+              <thead>
+                <tr><th>Phase</th><th>Queue</th><th>Estimate</th><th>Confidence</th><th>Passed</th></tr>
+              </thead>
+              <tbody id="inspection"></tbody>
+            </table>
+          </div>
+          <p class="note">Click a junction on either map to inspect it. Queue and estimate count vehicles on the link. Passed counts all departures so far.</p>
+        </section>
+      </div>
+      <details id="provenance">
+        <summary>Run IDs and demand fingerprints</summary>
+        <div id="ids"></div>
+        <button id="export">Download paired samples as CSV</button>
+      </details>
+    </section>
+    <section id="guide">
+      <h2>Reading the replay</h2>
+      <div class="notes">
+        <div>
+          <h3>Follow a queue</h3>
+          <p>This offline replay uses synthetic traffic. Each queue shows up to 12 vehicles per phase and excludes the external entry line. White dots illustrate departures between samples. Their paths and timing are schematic. Amber marks clearance, a delayed start or the end of a run.</p>
+        </div>
+        <div>
+          <h3>Check the sensor</h3>
+          <p>Compare each simulated queue with its sampled detector estimate. Zero confidence means a missing reading. Confidence is an assumed reliability score. Controllers act at their own decision times. EW and NS group east–west and north–south traffic. Highlighted rows have green.</p>
+        </div>
+        <div>
+          <h3>Compare the full runs</h3>
+          <p>Each run holds its final sample. Mean trip time covers completed trips only. Each departure adds CO₂ for the preceding wait and next moving leg, using HBEFA4 rates sampled at idle and 10 m/s. The chart compares one seed in the queue model.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <template id="side">
+    <article class="panel">
+      <div class="heading">
+        <span class="tag"></span>
+        <select class="controller"></select>
+        <span class="state"></span>
+      </div>
+      <canvas class="map" role="img"></canvas>
+      <dl>
+        <div><dt>Queued</dt><dd class="queue"></dd></div>
+        <div><dt>Completed</dt><dd class="trips"></dd></div>
+        <div><dt>Mean trip <span>· s</span></dt><dd class="travel"></dd></div>
+        <div><dt>Est. CO₂ <span>· kg</span></dt><dd class="co2"></dd></div>
+      </dl>
+    </article>
+  </template>
+</body>
+</html>

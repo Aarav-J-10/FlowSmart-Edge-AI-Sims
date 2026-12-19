@@ -1,0 +1,1 @@
+study_id,site_code,permission_ref,day_id,split,start_local,utc_offset,duration_s,weekday_or_weekend,peak_or_offpeak,weather,observer_code,approach,turn,vehicle_class,count,mean_queue_veh,max_queue_veh,saturated_discharge_veh_s,mean_headway_s,green_s,amber_s,red_clearance_s,ped_calls,cyclists,bus_occupancy_est,missing_reason,notes
